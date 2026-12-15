@@ -1,6 +1,6 @@
 import { Outlet } from "react-router"
 import { Navegador } from "../../common/components/navegador/Navegador"
-
+import './PublicLayout.css'
 
 export const PublicLayout = () => {
 
@@ -9,9 +9,8 @@ export const PublicLayout = () => {
 
             <header>
                 <h1>TIENDA - publico</h1>
-            </header>
-
-            <Navegador/>
+                <Navegador/>
+            </header>   
             
             <main>
 

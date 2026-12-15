@@ -8,9 +8,8 @@ export const PrivateLayout = () => {
 
             <header>
                 <h1>TIENDA - privado</h1>
+                <Navegador/>
             </header>
-
-           <Navegador/>
 
             <main>
 

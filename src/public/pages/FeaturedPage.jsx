@@ -1,6 +1,10 @@
 export const FeaturedPage = () => {
-    
+
   return (
-    <div>FeaturedPage</div>
+    <div>
+
+      <p>FeaturedPage</p>
+
+    </div>
   )
 }

@@ -1,22 +1,30 @@
-nav a {
-    background-color: rgb(82, 71, 61);
-    color: white;
-    padding: 1rem;
-    border-radius: 0px;
+nav {
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 20px;
+    align-items: center;
+}
 
+nav a {
+    background-color: rgba(255, 123, 0, 0.364);
+    color: white;
+    padding: 0.5rem;
+    text-align: center;
 }
 
 .activo {
-    color: white;
+    color: rgb(255, 255, 255);
     font-weight: bold;
-    background-color: rgb(105, 116, 106);
-    padding: 1rem;
-    border-radius: 0px;
+    background-color: rgba(255, 123, 0, 0.688);
+    padding: 0.5rem;
+    text-align: center;
 }
 
 nav a:hover {
-    background-color: white;
-    color: black;
+    color: rgb(54, 54, 54);
     border: 1px solid black;
 }
+
+
+
 

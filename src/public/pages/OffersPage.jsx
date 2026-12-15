@@ -1,6 +1,10 @@
 export const OffersPage = () => {
     
   return (
-    <div>OffersPage</div>
+    <div>
+
+      <p>OffersPage</p>
+      
+    </div>
   )
 }

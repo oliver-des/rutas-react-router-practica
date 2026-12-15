@@ -1,5 +1,9 @@
 export const RegistroPage = () => {
   return (
-    <div>RegistroPage</div>
+    <div>
+      
+      <p>RegistroPage</p>
+
+    </div>
   )
 }

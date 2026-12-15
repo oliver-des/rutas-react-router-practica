@@ -1,0 +1,9 @@
+header {
+    margin-left: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+
+main {
+    margin-top: 20px;
+}

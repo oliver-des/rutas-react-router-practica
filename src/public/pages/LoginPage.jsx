@@ -1,6 +1,10 @@
 export const LoginPage = () => {
-    
+
   return (
-    <div>LoginPage</div>
+    <div>
+
+      <p>LoginPage</p>
+      
+    </div>
   )
 }
