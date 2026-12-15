@@ -1,4 +1,6 @@
 import { Outlet } from "react-router"
+import { Navegador } from "../../common/components/navegador/Navegador"
+
 
 export const PrivateLayout = () => {
   return (
@@ -7,6 +9,8 @@ export const PrivateLayout = () => {
             <header>
                 <h1>TIENDA - privado</h1>
             </header>
+
+           <Navegador/>
 
             <main>
 
