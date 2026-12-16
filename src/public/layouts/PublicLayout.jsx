@@ -1,6 +1,6 @@
 import { Outlet } from "react-router"
 import { Navegador } from "../../common/components/navegador/Navegador"
-import './PublicLayout.css'
+import '../../common/layouts/layout.css'
 
 export const PublicLayout = () => {
 
