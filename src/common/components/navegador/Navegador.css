@@ -1,8 +1,10 @@
-nav li {
+nav ul {
     display: flex;
+    gap: 6px;
     justify-content: flex-end;
-    margin-right: 20px;
+    margin: 20px;
     align-items: center;
+    list-style: none;
 }
 
 nav a {

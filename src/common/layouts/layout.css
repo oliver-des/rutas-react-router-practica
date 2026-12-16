@@ -3,7 +3,3 @@ header {
     display: flex;
     justify-content: space-between;
 }
-
-main {
-    margin-top: 20px;
-}
