@@ -10,6 +10,7 @@ export const LoginPage = () => {
 
   const handleSubmit = () => {
     login({
+      id: 25,
       name: 'Oliver',
       role: 'admin'
     })

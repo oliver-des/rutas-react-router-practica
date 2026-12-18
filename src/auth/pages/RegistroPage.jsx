@@ -10,6 +10,7 @@ export const RegistroPage = () => {
 
   const handleClick = () => {
     register({
+      id: 25,
       name: 'Pepe',
       role: 'user'
     })

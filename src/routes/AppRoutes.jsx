@@ -36,7 +36,7 @@ export const AppRoutes = () => {
 
                         <Route path='/login' element={<LoginPage />} />
 
-                        <Route path='/registro' element={<RegistroPage />} />
+                        <Route path='/registro' element={<RegistroPage />} /> 
                     </Route>
                 }
 
